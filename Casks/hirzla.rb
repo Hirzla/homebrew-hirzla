@@ -1,6 +1,6 @@
 cask "hirzla" do
-  version "2.2.0"
-  sha256 "1c87b2f7f0dc87e1ebcafb36fa5563ec4314a75b75463c6089d64cec11894e3b"
+  version "2.3.0"
+  sha256 "a71eee424cd0bfa75bf5ea82993b02bda242433cd3fd76526e4eaf384aabbaad"
 
   url "https://github.com/Phdhebde/Hirzla/releases/download/v#{version}/Hirzla_#{version}_aarch64.pkg"
   name "Hirzla"
